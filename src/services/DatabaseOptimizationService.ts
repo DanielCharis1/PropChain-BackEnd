@@ -1,8 +1,8 @@
 import { Injectable, Logger } from '@nestjs/common';
 import { ConfigService } from '@nestjs/config';
-import { ReplicaManager, ReplicaStatus } from './ReplicaManager';
-import { ConnectionPool, PoolStats } from './ConnectionPool';
-import { QueryRouter, QueryStatistics } from './QueryRouter';
+import { ReplicaManager, ReplicaStatus } from '../database/ReplicaManager';
+import { ConnectionPool, PoolStats } from '../database/ConnectionPool';
+import { QueryRouter, QueryStatistics } from '../database/QueryRouter';
 
 export interface DatabaseMetrics {
   timestamp: Date;
